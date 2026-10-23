@@ -1,0 +1,43 @@
+{
+  "record": "https://zenodo.org/records/19186174",
+  "doi": "10.5281/zenodo.19186174",
+  "license": "CC-BY-4.0",
+  "files": [
+    {
+      "id": "2a075469-7d6c-45f3-a475-646b2bc57c9f",
+      "key": "pazpadz.mp4",
+      "size": 885072,
+      "checksum": "md5:de220c75f48aba21c24d8be8bb5a49ae",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/pazpadz.mp4/content"
+      }
+    },
+    {
+      "id": "72c5e719-de44-4a61-8b38-000615c2cb8f",
+      "key": "maz_v2.wav",
+      "size": 279990,
+      "checksum": "md5:6e7d21029e6a2648b70a9a9f7a27953b",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/maz_v2.wav/content"
+      }
+    },
+    {
+      "id": "29bbc9b3-8c5c-41ca-935d-a90f2043de72",
+      "key": "maz.wav",
+      "size": 509716,
+      "checksum": "md5:789fb9da822f28d34c1413cd4f5c55b2",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/maz.wav/content"
+      }
+    },
+    {
+      "id": "23a559cc-eb8a-4179-9e23-4bb8f270f2d7",
+      "key": "par.wav",
+      "size": 540144,
+      "checksum": "md5:fac329bef80edd3595b5fd382cc51ca4",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/par.wav/content"
+      }
+    }
+  ]
+}
