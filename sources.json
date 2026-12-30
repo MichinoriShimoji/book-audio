@@ -22,6 +22,15 @@
       }
     },
     {
+      "id": "191fbd63-2929-47b0-bf0c-6f64f66e04a2",
+      "key": "tar.wav",
+      "size": 456468,
+      "checksum": "md5:28be445afa3038a2eaa8aa3f539f5026",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/tar.wav/content"
+      }
+    },
+    {
       "id": "29bbc9b3-8c5c-41ca-935d-a90f2043de72",
       "key": "maz.wav",
       "size": 509716,
@@ -31,12 +40,57 @@
       }
     },
     {
+      "id": "4bc90aac-8e97-4de6-b37f-4a1e357f0025",
+      "key": "tarir.wav",
+      "size": 509716,
+      "checksum": "md5:1f81a320c23947a83a3f23b1d3cc0eca",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/tarir.wav/content"
+      }
+    },
+    {
+      "id": "5eac0abf-7d5b-4052-88c0-43b8a027f944",
+      "key": "prrma.mp4",
+      "size": 103517,
+      "checksum": "md5:cfc8bf3339bc89bcec47186001d4c7ec",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/prrma.mp4/content"
+      }
+    },
+    {
       "id": "23a559cc-eb8a-4179-9e23-4bb8f270f2d7",
       "key": "par.wav",
       "size": 540144,
       "checksum": "md5:fac329bef80edd3595b5fd382cc51ca4",
       "links": {
         "self": "https://zenodo.org/api/records/19186174/files/par.wav/content"
+      }
+    },
+    {
+      "id": "f883381a-fe26-498e-89b6-501d0834bd02",
+      "key": "pari.wav",
+      "size": 502108,
+      "checksum": "md5:9b28be13b402757bc38f7cda2111857f",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/pari.wav/content"
+      }
+    },
+    {
+      "id": "91f7ea0e-d1b1-45fe-96e4-a6f8580c84b6",
+      "key": "kan.wav",
+      "size": 699892,
+      "checksum": "md5:7e610a72269ca721df213eb3345045a0",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/kan.wav/content"
+      }
+    },
+    {
+      "id": "0437a2b9-04f9-4be4-9f7a-af1da3161992",
+      "key": "kam.wav",
+      "size": 494500,
+      "checksum": "md5:38dbff99edf156080e46a7b8edd392b7",
+      "links": {
+        "self": "https://zenodo.org/api/records/19186174/files/kam.wav/content"
       }
     }
   ]
